@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leakly – Hesap ve Veri Silme / Account and Data Deletion</title>
+<meta name="description" content="Leakly hesabınızı ve ilişkili verilerinizi nasıl sildirebileceğinizi öğrenin. How to delete your Leakly account and associated data.">
+<style>
+  :root {
+    --bg: #0f1729;
+    --surface: #17213a;
+    --line: #26324f;
+    --text: #e8edf7;
+    --muted: #9aa6bf;
+    --mint: #3ecf8e;
+    --coral: #ff6b81;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-padding-top: 1rem; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  header { margin-bottom: 2.5rem; }
+  .brand { font-size: 1.1rem; font-weight: 700; letter-spacing: .01em; }
+  .brand b { color: var(--mint); }
+  .langs { margin-top: .75rem; display: flex; gap: 1rem; font-size: .95rem; }
+  a { color: var(--mint); }
+  a:focus-visible { outline: 2px solid var(--mint); outline-offset: 3px; border-radius: 3px; }
+  section { padding-top: 1.5rem; border-top: 1px solid var(--line); margin-top: 1.5rem; }
+  section:first-of-type { border-top: 0; margin-top: 0; padding-top: 0; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .75rem; }
+  h2 { font-size: 1.1rem; margin: 2rem 0 .5rem; }
+  p { margin: .5rem 0; }
+  ol, ul { padding-left: 1.25rem; margin: .5rem 0; }
+  li { margin: .35rem 0; }
+  .lead { color: var(--muted); }
+  .note {
+    background: var(--surface);
+    border-left: 3px solid var(--coral);
+    padding: .75rem 1rem;
+    border-radius: 0 6px 6px 0;
+    margin-top: 1rem;
+    color: var(--text);
+  }
+  .mail {
+    display: inline-block;
+    margin-top: .5rem;
+    padding: .6rem 1rem;
+    background: var(--mint);
+    color: #0b1020;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+  }
+  .mail:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
+  footer { margin-top: 3rem; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); padding-top: 1rem; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">Leakly <b>·</b> Inomobix</div>
+    <nav class="langs" aria-label="Language">
+      <a href="#tr">Türkçe</a>
+      <a href="#en">English</a>
+    </nav>
+  </header>
+
+  <section id="tr" lang="tr">
+    <h1>Leakly hesap ve veri silme</h1>
+    <p class="lead">Bu sayfa, Inomobix tarafından geliştirilen Leakly uygulamasındaki hesabınızı ve ilişkili verilerinizi nasıl sildirebileceğinizi açıklar.</p>
+
+    <h2>Yöntem 1: Uygulama içinden</h2>
+    <ol>
+      <li>Leakly uygulamasını açın ve hesabınızla giriş yapın.</li>
+      <li><strong>Ayarlar</strong> sekmesine gidin.</li>
+      <li><strong>Hesap</strong> bölümünde <strong>Hesabı Sil</strong>'e dokunun.</li>
+      <li>Onay ekranında silme işlemini onaylayın. Gerekirse Google hesabınızla yeniden giriş yapmanız istenebilir.</li>
+    </ol>
+
+    <h2>Yöntem 2: E-posta ile talep</h2>
+    <p>Uygulamaya erişemiyorsanız veya uygulamayı kaldırdıysanız, hesabınızla ilişkili Google e-posta adresinizden aşağıdaki adrese yazın. Konu satırına “Hesap silme talebi” yazın.</p>
+    <a class="mail" href="mailto:inomobix.support@gmail.com?subject=Hesap%20silme%20talebi%20%2F%20Account%20deletion%20request">inomobix.support@gmail.com</a>
+    <p>Talebiniz en geç 30 gün içinde işleme alınır.</p>
+
+    <h2>Silinen veriler</h2>
+    <ul>
+      <li>Hesap bilgileriniz: ad, e-posta adresi ve kullanıcı kimliği</li>
+      <li>Eklediğiniz tüm abonelikler: ad, açıklama, notlar, tutar, para birimi, ödeme dönemi, tarihler, kategori, hatırlatma tercihleri, kullanım hedefi ve uygulama paket adı</li>
+      <li>Tasarruf kayıtlarınız</li>
+      <li>Uygulama ayarlarınız</li>
+    </ul>
+    <p>Uygulama içinden silme işlemi tamamlandığında bu veriler buluttan kalıcı olarak kaldırılır.</p>
+
+    <h2>Saklanabilecek veriler</h2>
+    <ul>
+      <li>Çökme raporları (Firebase Crashlytics) ve reklam verileri (Google AdMob) Google tarafında kendi saklama politikalarına göre tutulur ve tarafımızdan silinemez.</li>
+      <li>Pro aboneliğiniz Google Play üzerinden yönetilir. Hesabı silmek aboneliği iptal etmez. Faturalandırmayı durdurmak için Google Play &gt; Ödemeler ve abonelikler bölümünden iptal edin.</li>
+    </ul>
+
+    <p class="note">Hesap silme geri alınamaz. Silinen veriler kurtarılamaz.</p>
+  </section>
+
+  <section id="en" lang="en">
+    <h1>Leakly account and data deletion</h1>
+    <p class="lead">This page explains how to delete your account and associated data in the Leakly app, developed by Inomobix.</p>
+
+    <h2>Option 1: In the app</h2>
+    <ol>
+      <li>Open the Leakly app and sign in.</li>
+      <li>Go to the <strong>Settings</strong> tab.</li>
+      <li>Under <strong>Account</strong>, tap <strong>Delete Account</strong>.</li>
+      <li>Confirm the deletion. You may be asked to sign in with your Google account again.</li>
+    </ol>
+
+    <h2>Option 2: Request by email</h2>
+    <p>If you can't access the app or have uninstalled it, email us from the Google email address linked to your account. Use “Account deletion request” as the subject.</p>
+    <a class="mail" href="mailto:inomobix.support@gmail.com?subject=Account%20deletion%20request%20%2F%20Hesap%20silme%20talebi">inomobix.support@gmail.com</a>
+    <p>We process requests within 30 days.</p>
+
+    <h2>Data that is deleted</h2>
+    <ul>
+      <li>Your account details: name, email address and user ID</li>
+      <li>All subscriptions you added: name, description, notes, amount, currency, billing period, dates, category, reminder preferences, usage goal and app package name</li>
+      <li>Your savings records</li>
+      <li>Your app settings</li>
+    </ul>
+    <p>When deletion from within the app completes, this data is permanently removed from our cloud storage.</p>
+
+    <h2>Data that may be retained</h2>
+    <ul>
+      <li>Crash reports (Firebase Crashlytics) and advertising data (Google AdMob) are held by Google under its own retention policies and can't be deleted by us.</li>
+      <li>Your Pro subscription is managed by Google Play. Deleting your account does not cancel it. To stop billing, cancel it in Google Play &gt; Payments &amp; subscriptions.</li>
+    </ul>
+
+    <p class="note">Account deletion is permanent. Deleted data can't be recovered.</p>
+  </section>
+
+  <footer>
+    Leakly · Inomobix · <a href="mailto:inomobix.support@gmail.com">inomobix.support@gmail.com</a> ·
+    <a href="privacy-policy.html">Gizlilik Politikası / Privacy Policy</a>
+  </footer>
+</main>
+</body>
+</html>
